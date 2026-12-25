@@ -17,7 +17,13 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "SafeSteps AI - Asisten Evakuasi Gempa",
-  description: "Asisten evakuasi cerdas berbasis data BMKG terkini untuk keselamatan Anda dan keluarga.",
+  description:
+    "Asisten evakuasi cerdas berbasis GPS & BMKG yang tetap dapat diakses tanpa sinyal (PWA Offline).",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "SafeSteps AI",
+  },
   other: {
     "dicoding:email": "tamaketuahimpunan@gmail.com",
   },
